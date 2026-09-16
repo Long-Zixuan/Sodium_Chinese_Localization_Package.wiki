@@ -32,7 +32,7 @@ Since the official launcher has no support for installing mods automatically, yo
 [NeoForge](https://neoforged.net/)从Minecraft 1.20开始支持。  
 本指南的其余部分将指导您安装Fabric Loader，这是一个易于使用、轻量级和可靠的选项，不会以任何方式影响Minecraft的游戏玩法或行为。这也是新手玩家的最佳选择，因为它与现有的Minecraft保存文件和几乎所有多人游戏服务器完全兼容。  
 
-由于《我的世界》没有正式支持模组，您必须安装支持的模组加载器才能安装任何模组。Sodium目前支持以下模组加载器，具体取决于您要使用的《我的天地》版本。  
+由于《我的世界》没有正式支持模组，您必须安装支持的模组加载器才能安装任何模组。Sodium目前支持以下模组加载器，具体取决于您要使用的《我的世界》版本。  
 
 [为Modrinth Launcher安装结构加载器](https://wiki.fabricmc.net/player:tutorials:third-party:modrinth)  
 安装模组加载器后，点击新创建的实例，选择添加内容，然后从可用模组列表中选择钠-汉化包。  
