@@ -14,11 +14,11 @@
 
 由于《我的世界》没有正式支持模组，您必须安装支持的模组加载器才能安装任何模组。Sodium目前支持以下模组加载器，具体取决于您要使用的《我的世界》版本。  
 
-[为Modrinth Launcher安装结构加载器](https://wiki.fabricmc.net/player:tutorials:third-party:modrinth)  
+[为Modrinth Launcher安装加载器](https://wiki.fabricmc.net/player:tutorials:third-party:modrinth)  
 安装模组加载器后，点击新创建的实例，选择添加内容，然后从可用模组列表中选择钠-汉化包。  
-[为Prism发射器安装织物加载器](https://wiki.fabricmc.net/player:tutorials:third-party:prism)  
+[为Prism发射器安装加载器](https://wiki.fabricmc.net/player:tutorials:third-party:prism)  
 安装mod加载器后，右键单击新创建的实例并选择编辑。然后，在打开的实例设置窗口中，从左侧边栏中选择Mods，然后选择右侧的下载Mods。从可用的mods列表中搜索Sodium，并安装最新版本。  
-[为Minecraft启动器安装结构加载器](https://docs.fabricmc.net/players/installing-fabric)  
+[为Minecraft启动器安装加载器](https://docs.fabricmc.net/players/installing-fabric)  
 由于官方启动器不支持自动安装mods，您需要从[Modrinth](https://modrinth.com/mod/mc1.16.5-sodium-chinese-localization-pack)或者[CurseForge]  (https://www.curseforge.com/minecraft/mc-mods/sodium-chinese-localization-package1-16-x)下载钠-汉化包，然后将其复制到您的mods文件夹中。  
 
 ## Choosing a Launcher
