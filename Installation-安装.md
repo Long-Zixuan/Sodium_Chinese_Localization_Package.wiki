@@ -19,7 +19,7 @@
 [为Prism发射器安装加载器](https://wiki.fabricmc.net/player:tutorials:third-party:prism)  
 安装mod加载器后，右键单击新创建的实例并选择编辑。然后，在打开的实例设置窗口中，从左侧边栏中选择Mods，然后选择右侧的下载Mods。从可用的mods列表中搜索Sodium，并安装最新版本。  
 [为Minecraft启动器安装加载器](https://docs.fabricmc.net/players/installing-fabric)  
-由于官方启动器不支持自动安装mods，您需要从[Modrinth](https://modrinth.com/mod/mc1.16.5-sodium-chinese-localization-pack)或者[CurseForge] (https://www.curseforge.com/minecraft/mc-mods/sodium-chinese-localization-package1-16-x)下载钠-汉化包，然后将其复制到您的mods文件夹中。  
+由于官方启动器不支持自动安装mods，您需要从[Modrinth](https://modrinth.com/mod/mc1.16.5-sodium-chinese-localization-pack)或者[CurseForge](https://www.curseforge.com/minecraft/mc-mods/sodium-chinese-localization-package1-16-x)下载钠-汉化包，然后将其复制到您的mods文件夹中。  
 
 ## Choosing a Launcher
 To install Minecraft mods, you will need to use a supported launcher. For the best experience, we encourage that you use one of these recommended third-party launchers, which make it easy to automatically download and install all your favorite mods.
